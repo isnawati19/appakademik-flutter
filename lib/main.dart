@@ -5,7 +5,7 @@ import 'package:http/http.dart' as http;
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
-
+import 'views/jadwal_view.dart';
 // ======================================================
 // ALAMAT API
 // ======================================================
@@ -174,7 +174,7 @@ class HalamanDetail extends StatelessWidget {
       );
       label = 'Data Jadwal Kuliah';
       ikon = Icons.calendar_month;
-      tujuan = const JadwalKuliahApi();
+      tujuan = const JadwalPage();
     }
 
     return Scaffold(
